@@ -1290,6 +1290,24 @@
   "symbol": "FLOAT",
   "tracked": false
  },
+ "1CaAD2svn795gq32eUgjkxxywJqNzezyUTsCvc8FzfJ": {
+  "created_at": 1795968225.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 109357.435,
+  "pool": "86JS6gMxXfhvv312p5RWSc2qNb64vnAS14rWphRb8XmS",
+  "rug": {
+   "danger_risks": [
+    "Single holder ownership",
+    "Low Liquidity"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 49.99955277938794,
+   "top10_holder_pct": 49.99955277938794
+  },
+  "symbol": "Ani",
+  "tracked": false
+ },
  "1LZzMX9jQq4v68im3vEyF3jzVGDECDzUvLxvGd65uHe": {
   "created_at": 1792296909.0,
   "first_seen": 1792298752.150445,
@@ -1723,6 +1741,26 @@
   "symbol": "ELON2028",
   "tracked": true
  },
+ "27yTHjadHHny6yRHS9BpFhJ2nd27mJRLHAQUA4iZF3MS": {
+  "created_at": 1795976960.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 154021.521,
+  "pool": "2UVndTRvfj8taS8rxne6T8D44P2pzjQFj2VJH1brAhia",
+  "rug": {
+   "danger_risks": [
+    "Top 10 holders high ownership",
+    "Single holder ownership",
+    "Low Liquidity",
+    "High ownership"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 95.13483980745733,
+   "top10_holder_pct": 97.88961784115968
+  },
+  "symbol": "Fortnite2",
+  "tracked": false
+ },
  "28Pnosz4dtNRNQZScnq4yieDJNJAhDbnkqa9qRXYpump": {
   "created_at": 1793709203.0,
   "first_seen": 1793734645.2118657,
@@ -1861,6 +1899,23 @@
   },
   "symbol": "XTO",
   "tracked": true
+ },
+ "2FJwu2UDYf988XtTuAATSMD9CuZtfZhetD8FySZ96b5M": {
+  "created_at": 1796023829.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 98134.918,
+  "pool": "4ktLcT34UADSSi2RCKMM6otut3xRDYu7DMY3k4vNsV5V",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 7.792319173085473e-10,
+   "max_holder_pct": 4.0879411275418835,
+   "top10_holder_pct": 30.572837770397307
+  },
+  "symbol": "Ttwo",
+  "tracked": false
  },
  "2FKNX6mvheXQkYF3ozAatnzbyH29TEqaC1eV3xwBpump": {
   "created_at": 1794155908.0,
@@ -2017,6 +2072,23 @@
   "symbol": "USPR",
   "tracked": true
  },
+ "2LZiYR8jD5QPxiEMZGvMAL7NXL5AXyCWmRzLSbSiUamw": {
+  "created_at": 1796015451.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 50033.7321,
+  "pool": "7NdU3BQK5Nr3oZiZvtxyKvAgB4mszF7GKDtiskDQMQjS",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": 0.0,
+   "lp_locked_pct": 0.0,
+   "max_holder_pct": 0.9344023503778047,
+   "top10_holder_pct": 8.992991038422783
+  },
+  "symbol": "DOPE",
+  "tracked": false
+ },
  "2Lw9FQA1iAwg5Wo1NTh8GTs3zmVQc7XHGBbexqZgqtWJ": {
   "created_at": 1794834523.0,
   "first_seen": 1795701697.99844,
@@ -2093,6 +2165,21 @@
   },
   "symbol": "ANT",
   "tracked": false
+ },
+ "2QDF1SakZ6udbcHAT83B6q7EYnvSH13vTVwiZywKpump": {
+  "created_at": 1795969104.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 753721.7725,
+  "pool": "EWBd4xxhDAkLAZgKrNGfFuggnKRJuhpaVfvKb7ku5THf",
+  "rug": {
+   "danger_risks": [],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 1.0045691431127364,
+   "top10_holder_pct": 10.045691431127363
+  },
+  "symbol": "USOI",
+  "tracked": true
  },
  "2QsEsecx1pCcnQxtCZ8DvtSEVftXyoyLVDE17viKpump": {
   "created_at": 1793806003.0,
@@ -2475,6 +2562,23 @@
   },
   "symbol": "LEOSTAR",
   "tracked": true
+ },
+ "2dMrSegJwz1cuUdL54QZUaisoqqyPWfRop6yeWzykFJD": {
+  "created_at": 1796012887.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 221096.8305,
+  "pool": "DBU1n66xsKbdfxntqHepBP5pZ2Rm7cGLgoqQ8a3JMbNL",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 3.976686166155544e-10,
+   "max_holder_pct": 19.8991197574493,
+   "top10_holder_pct": 25.960068202089598
+  },
+  "symbol": "JINGWA",
+  "tracked": false
  },
  "2dZz37f1bpm2iv4wxfpLeBtEikghUEc2b8GTnB4DET2f": {
   "created_at": 1793897155.0,
@@ -5858,6 +5962,21 @@
   "symbol": "slopcannon",
   "tracked": true
  },
+ "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": {
+  "created_at": 1795990927.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 80477.2866,
+  "pool": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
+  "rug": {
+   "danger_risks": [],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 2.8680453695320565,
+   "top10_holder_pct": 21.443536414053014
+  },
+  "symbol": "GROKTIMUS",
+  "tracked": true
+ },
  "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ": {
   "created_at": 1792088760.0,
   "first_seen": 1792094153.547201,
@@ -6773,6 +6892,24 @@
   "symbol": "Winston",
   "tracked": false
  },
+ "5kcgteeraqnoLcHr7CH4N1WfEPdJRSzEWsTe7Q7gCvrw": {
+  "created_at": 1796024232.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 75865.17,
+  "pool": "EZTWVuyfUr1YZwC1SEKzjDuJ9aD5pfmhDUUJ5XM8L2vN",
+  "rug": {
+   "danger_risks": [
+    "Single holder ownership",
+    "Low Liquidity"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 40.5562859188514,
+   "top10_holder_pct": 49.7880456401676
+  },
+  "symbol": "Jensen",
+  "tracked": false
+ },
  "5kckwH9FJ8qYyiViZh6G3zy6ZAy94kSSPGn76w3wCJNN": {
   "created_at": 1792087998.0,
   "first_seen": 1792094153.547201,
@@ -7007,6 +7144,23 @@
    "top10_holder_pct": 10.1687114681964
   },
   "symbol": "NEX Ai",
+  "tracked": false
+ },
+ "5sPtvdmak8h3tTQPVXK7kt1rvjHknPTqafM9Qn3XN7cp": {
+  "created_at": 1795980548.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 66656.7763,
+  "pool": "4K2Mx5mxQzuyiL3LHVb8iBTtH3FeYhUAf3ovQ6QxUTrM",
+  "rug": {
+   "danger_risks": [
+    "Low Liquidity"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 95.53812692375149,
+   "top10_holder_pct": 99.9995576310648
+  },
+  "symbol": "freg",
   "tracked": false
  },
  "5shzBFRCpn5H8fJcWyCpd1s7avjgY1gMbPBU6nFvukij": {
@@ -7268,6 +7422,21 @@
   "symbol": "mihao",
   "tracked": false
  },
+ "62aoEoisG24grFsmpmZYsvCmrWyqWeAofJ6qEJG9pump": {
+  "created_at": 1795978276.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 1461646.7582,
+  "pool": "4FVZJpEkWvx5SRzDLoVDZvpKoYhma8uf5HiJrAyyMNMB",
+  "rug": {
+   "danger_risks": [],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 0.022728452605692003,
+   "top10_holder_pct": 0.22728452554531844
+  },
+  "symbol": "ABR",
+  "tracked": true
+ },
  "63RUzmZmEKmhC6VZ8WNjADh4GYcgSdL5QyG1we1W1f42": {
   "created_at": 1795456864.0,
   "first_seen": 1795489048.7182257,
@@ -7515,6 +7684,23 @@
    "top10_holder_pct": 13.677503496895282
   },
   "symbol": "PIPI",
+  "tracked": false
+ },
+ "6B4MSkPxg9RfMTQBBQf29QdYLUg8kXayNTNXz7VaxNFv": {
+  "created_at": 1795999356.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 50410.2707,
+  "pool": "BUMdP6P262V5wR3LLkyk4h6pBHcrQQZHdTV9mag82m9q",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": 0.0,
+   "lp_locked_pct": 0.0,
+   "max_holder_pct": 0.9151971773270999,
+   "top10_holder_pct": 9.033813017558
+  },
+  "symbol": "RKC",
   "tracked": false
  },
  "6B9bcnxTsFHQmPtUHTxW3FgBtLcXc447EFgpjEfMpump": {
@@ -9000,6 +9186,23 @@
    "top10_holder_pct": 30.486197676592262
   },
   "symbol": "NamiAgent",
+  "tracked": false
+ },
+ "6t9G46n9VPu1v1BPLtNZzpMxz1mQFwU3hyG7hatkJZ67": {
+  "created_at": 1796025559.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 153937.8354,
+  "pool": "9ZmoRM6Q5YxaByQaV4qLCudHRoKFpdUYM2CGQg6zTy3y",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 3.817441177393181e-10,
+   "max_holder_pct": 2.1371029594863,
+   "top10_holder_pct": 10.884782003875799
+  },
+  "symbol": "DIT",
   "tracked": false
  },
  "6teVDTEKupN2kU6jPYH8gobZcfjBgG219t5RXGpjpump": {
@@ -10520,6 +10723,24 @@
   "symbol": "Optimus",
   "tracked": false
  },
+ "7hstJ68gWGQLcTHZU56ahbBoL4af2cn68HSUAVqhK7M": {
+  "created_at": 1796021805.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 113818.5518,
+  "pool": "Dz8WiBizDQi26rc7GHVsRg1nnMr42YHF9QPCRrXCxeoK",
+  "rug": {
+   "danger_risks": [
+    "Single holder ownership",
+    "Low Liquidity"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 49.96873439162457,
+   "top10_holder_pct": 50.02985016417817
+  },
+  "symbol": "ElonCoin",
+  "tracked": false
+ },
  "7i9B3L5cQzpEM635hPsRBXaZGV4LpkVSKPgMgxMNij2": {
   "created_at": 1792964145.0,
   "first_seen": 1792967956.7285025,
@@ -10863,6 +11084,24 @@
    "top10_holder_pct": 13.619072896418126
   },
   "symbol": "NEX Ai",
+  "tracked": false
+ },
+ "7shsifmGC7ES8zfvv1utfMH28GhCa8C6rqWgHtSyybW": {
+  "created_at": 1795962727.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 91104.3005,
+  "pool": "24SGLGc7E7AHKjgWb96hMRi6GmqmzEq9bmB1JJTgzWe8",
+  "rug": {
+   "danger_risks": [
+    "Single holder ownership",
+    "Low Liquidity"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 49.90417293629914,
+   "top10_holder_pct": 49.95516237218367
+  },
+  "symbol": "ELON6900",
   "tracked": false
  },
  "7tWYVNisWRv773MJ2a4ABKyVyF84dybJ2mBL5XG3CgL": {
@@ -11270,6 +11509,27 @@
   "symbol": "Singularit",
   "tracked": true
  },
+ "85gvBTbo7F8prHE7q5QjR8bsqSxc68Acy27iugHKC5e": {
+  "created_at": 1796009356.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 140848.816,
+  "pool": "H8fJwEKqZLHxfx5wPWqvwgcCfzRa32jMCpoi7hyscdRu",
+  "rug": {
+   "danger_risks": [
+    "Creator history of rugged tokens",
+    "Top 10 holders high ownership",
+    "Single holder ownership",
+    "Low Liquidity",
+    "High ownership"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 97.2493614466567,
+   "top10_holder_pct": 98.8119513973057
+  },
+  "symbol": "USAID",
+  "tracked": false
+ },
  "85mEALGuRCMmmMo7YD51pMfEjWisbHHRwZX8t7Bpump": {
   "created_at": 1793974602.0,
   "first_seen": 1794082719.436552,
@@ -11284,6 +11544,23 @@
   },
   "symbol": "0DAY",
   "tracked": true
+ },
+ "87C8VrqwWPxDEikwbgaaefjuw2pmVKAxLuKnMgy9F9fK": {
+  "created_at": 1795880439.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 1470154543.3778,
+  "pool": "4YmcGmwEdEfMhP6bGgt1V2tASykC2K6Sg5oBxRyNabK8",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": 0.0,
+   "lp_locked_pct": 0.0,
+   "max_holder_pct": 0.007079428616788899,
+   "top10_holder_pct": 0.0070797205557686215
+  },
+  "symbol": "MONERO",
+  "tracked": false
  },
  "87CQtouHSb6YCXaPZ1pp8jD56VudRMXBVqU3oDMD1UJT": {
   "created_at": 1794004380.0,
@@ -13646,6 +13923,23 @@
   "symbol": "Mistral AI",
   "tracked": false
  },
+ "9R8YcZtp2dJQcW1zeyruWM29WmakoTmc97PumavWGwuo": {
+  "created_at": 1796025270.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 66492.4975,
+  "pool": "BpyiLsHiBTEbWamRKV75TXFvCYUJXmkYkkwGuhPDp3wa",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 7.366182070643185e-10,
+   "max_holder_pct": 3.538946262494054,
+   "top10_holder_pct": 19.411645814604555
+  },
+  "symbol": "\u5b59\u5b87\u6668",
+  "tracked": false
+ },
  "9RDRBf7rK9wYxwYsiqi7N1da2yH3ZEBrYSTeJZjqpump": {
   "created_at": 1793419564.0,
   "first_seen": 1793426188.7292557,
@@ -14248,6 +14542,23 @@
   "symbol": "fomo",
   "tracked": false
  },
+ "9f7vKNxhRHZYPBzAF5zGVGsL74LXy4A292S7UNTpump": {
+  "created_at": 1795922710.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 149803.6657,
+  "pool": "E4dAgtQFfs9pNJz7EMM6c6ViXtMgr7cs4SDFkMAQ9ofa",
+  "rug": {
+   "danger_risks": [
+    "Low Liquidity"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 0.0473697908548203,
+   "top10_holder_pct": 0.04748087600840856
+  },
+  "symbol": "ABR",
+  "tracked": false
+ },
  "9fAmTLpvb4pmsYXk5WMx6Kb1JSmi5mFMzTuvr7F8Tpk9": {
   "created_at": 1791688546.0,
   "first_seen": 1791698394.109973,
@@ -14677,6 +14988,23 @@
   },
   "symbol": "CHICO",
   "tracked": true
+ },
+ "9vDpbLgKgSfVgBxvPWE7zfaAK9Fwf6HmGwW26cMdB7vR": {
+  "created_at": 1796021998.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 135836.2161,
+  "pool": "9oD3AY9N2kXfhEni391qpWnsE5uXwBRzrbFxq9JH4EwK",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 7.141778489984105e-10,
+   "max_holder_pct": 7.289547868418,
+   "top10_holder_pct": 36.6196273268093
+  },
+  "symbol": "MITO",
+  "tracked": false
  },
  "9vHb8cc3hSF4NHorFpXVfqPb4PxHUhbHcAGtJEPeT2e9": {
   "created_at": 1791702477.0,
@@ -16047,6 +16375,26 @@
    "top10_holder_pct": 11.95354745537108
   },
   "symbol": "USNR",
+  "tracked": false
+ },
+ "AgWf8zk1yJodszebyb4kbCA7vCz8sdAoiXETJyYJHvtN": {
+  "created_at": 1795972092.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 121098.6696,
+  "pool": "42pAWiJtL3gEFhADty9gwGp9uiLG7G5VwjS9FNrfC3GM",
+  "rug": {
+   "danger_risks": [
+    "Top 10 holders high ownership",
+    "Single holder ownership",
+    "Low Liquidity",
+    "High ownership"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 97.72538822909452,
+   "top10_holder_pct": 98.97970368694115
+  },
+  "symbol": "ZOTH",
   "tracked": false
  },
  "Ah1EeD9hxQAM4jT5YvhUZvDS9SsfpaZPY52RuPwnG2VG": {
@@ -18672,6 +19020,23 @@
   "symbol": "AODF",
   "tracked": true
  },
+ "CFhGhRBVyVqcRK5Uca66pTVqHMQNLrFGwyvqTbPsorVW": {
+  "created_at": 1796026518.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 73759.3901,
+  "pool": "Hf9gQTNHcj3rEMkqp3CoJRq54Rn7cWgEbiPQA4Vqtz65",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 6.840583160933546e-10,
+   "max_holder_pct": 3.4618975409621,
+   "top10_holder_pct": 23.119999180724
+  },
+  "symbol": "GTA 6 Coin",
+  "tracked": false
+ },
  "CFrEEKrVtJ8xkpBTuA6n6x3C4cJiheRSU1Zu2wXwoaLd": {
   "created_at": 1791675613.0,
   "first_seen": 1791698394.109973,
@@ -19441,6 +19806,23 @@
   },
   "symbol": "USDF",
   "tracked": true
+ },
+ "CiCcsXzzJXNrtFauQeWpJ5XfrZoD6XaKC5Rq4b3JDaJp": {
+  "created_at": 1796018855.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 191984.3768,
+  "pool": "FFbtu9zJHt6HupyfHSwaLgnCjavxPbv1rk83NsTEk5xk",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 4.235835397162089e-10,
+   "max_holder_pct": 25.339860871642472,
+   "top10_holder_pct": 28.875386488536105
+  },
+  "symbol": "AVREN",
+  "tracked": false
  },
  "CiMyaPC9icicJxkFqvqpgL2YT2FjEQmGx1YVdG78pump": {
   "created_at": 1794707514.0,
@@ -24342,6 +24724,23 @@
   "symbol": "FULL",
   "tracked": false
  },
+ "FMtLpa6ZEmBaHkNjVWWXeQs9eRKoykoBDCRebziQQMc8": {
+  "created_at": 1796026215.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 138760.5233,
+  "pool": "7vjcQnLCtFUM2osVZH4xpzNWQBjxG6oJdKVNRFLEcvBQ",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 3.817441177393181e-10,
+   "max_holder_pct": 2.8263196417557,
+   "top10_holder_pct": 9.0833775560872
+  },
+  "symbol": "USAID",
+  "tracked": false
+ },
  "FMy8Z8jwDazbm5qQhUar8iNy9uFGu8xoL47S6sZ1UaUz": {
   "created_at": 1795157934.0,
   "first_seen": 1795159777.3315427,
@@ -28630,6 +29029,21 @@
   "symbol": "SI276",
   "tracked": true
  },
+ "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": {
+  "created_at": 1795907846.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 69539.0642,
+  "pool": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
+  "rug": {
+   "danger_risks": [],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 2.5146460851298604,
+   "top10_holder_pct": 10.059071511338136
+  },
+  "symbol": "Fortnite2",
+  "tracked": true
+ },
  "HtPA3hc9gK5vH34UrxeyjS3uBe5Gz9LTAp9vD5sggWo": {
   "created_at": 1794816569.0,
   "first_seen": 1794854433.7747269,
@@ -30249,6 +30663,23 @@
   "symbol": "rockstar",
   "tracked": false
  },
+ "LLTKUmpQBisrPCbKqo5wTYUDfBuG9Es4Eg1Tb8bJiAV": {
+  "created_at": 1796027506.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 102630.627,
+  "pool": "5GYfLoA8h7482hdEPwjvpbZ4Y1srViEGq6zYKujjNhEG",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 4.033551472345891e-11,
+   "max_holder_pct": 1.986098080928832,
+   "top10_holder_pct": 4.350537092864317
+  },
+  "symbol": "KarenBench",
+  "tracked": false
+ },
  "LLtMywng58JeRkQrXWHq1k1PpurZQUQQwoGJmv6Sutf": {
   "created_at": 1793637466.0,
   "first_seen": 1793644309.473349,
@@ -30738,6 +31169,26 @@
   "symbol": "USOE",
   "tracked": true
  },
+ "MatJK9dfoNTQ6ntvwwVqW7rnJfzEmCb8RVzaxT3Rr8g": {
+  "created_at": 1796024728.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 65889.796,
+  "pool": "Adge1nR5oiZmjPpXitAQFU9fWzt7S816FwokHPBpnPXW",
+  "rug": {
+   "danger_risks": [
+    "Top 10 holders high ownership",
+    "Single holder ownership",
+    "Low Liquidity",
+    "High ownership"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 83.4972300001389,
+   "top10_holder_pct": 90.4944647951291
+  },
+  "symbol": "MemeMode",
+  "tracked": false
+ },
  "Maz7iCGUWFZQKptKTTAMtXyoLEPQs6ioW2gtvrx2mdn": {
   "created_at": 1791673665.0,
   "first_seen": 1791675582.879936,
@@ -30881,6 +31332,23 @@
    "top10_holder_pct": 99.97392271732657
   },
   "symbol": "RUGGED",
+  "tracked": false
+ },
+ "N1JdPFFhj7KaK2U6BCCdgAiPpC4yetTuQZAVhgZVLZa": {
+  "created_at": 1796026198.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 86906.2023,
+  "pool": "DeQVHXgLxtZ9DuTvbgRBMyBMPtAnp6R78SxFK8Q5oRp4",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 1.451146429628799e-10,
+   "max_holder_pct": 2.95297483006534,
+   "top10_holder_pct": 10.45294297726427
+  },
+  "symbol": "RocketX",
   "tracked": false
  },
  "N7Dc6CWLVeSgb9EedTbspyiv2ywzJuDFicHrBCvkyXK": {
@@ -31603,6 +32071,23 @@
   "symbol": "MOGZ",
   "tracked": true
  },
+ "Pne5quLG2heRVfy87dt9Fn42mGnXvMRpFi8KF2tdNFi": {
+  "created_at": 1796026454.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 96402.5519,
+  "pool": "GPTvEt8qaDe6DK5AHPGaPeuKjuPmDmNEDNQ19hriqpcD",
+  "rug": {
+   "danger_risks": [
+    "Large Amount of LP Unlocked"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 4.406453939991113e-11,
+   "max_holder_pct": 2.108725863625252,
+   "top10_holder_pct": 7.158837050426146
+  },
+  "symbol": "JINGWA",
+  "tracked": false
+ },
  "Pp2EF8WSXARj2Tg72ar79xAK4jjZbwdQ3LT3YZkhr6X": {
   "created_at": 1795294426.0,
   "first_seen": 1795297358.198774,
@@ -31827,6 +32312,27 @@
    "top10_holder_pct": 49.999329049309985
   },
   "symbol": "OpenIndex",
+  "tracked": false
+ },
+ "QPQ2FdjJ9GXjQpRFis4dop2CSXhKQjuqifQRKKZviGd": {
+  "created_at": 1795976788.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 130341.5426,
+  "pool": "3PYUPdYyaujPTm9HnCyrXjvD9cu3kquSBpTVpvrkmWso",
+  "rug": {
+   "danger_risks": [
+    "Top 10 holders high ownership",
+    "Single holder ownership",
+    "Single holder ownership",
+    "Low Liquidity",
+    "High ownership"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 49.982371497852036,
+   "top10_holder_pct": 99.99928690928388
+  },
+  "symbol": "NINE",
   "tracked": false
  },
  "QQdUVyjCM8qKSres4QP9MQMcZRvkT3NFnVKgfs5JoC7": {
@@ -32085,6 +32591,21 @@
   },
   "symbol": "\u7279\u65af\u62c9\u80fd\u98de",
   "tracked": false
+ },
+ "R9Gr9oUoJYPSoudnAgWDQX1HY3Cbv3LQujToNE6pump": {
+  "created_at": 1795973096.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 3729178.4422,
+  "pool": "5ogNiNC1Qv7cDojsGgJnPUBGDfyW1g8n177FGjpi1UQb",
+  "rug": {
+   "danger_risks": [],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 0.044290770493561546,
+   "top10_holder_pct": 0.442907704058815
+  },
+  "symbol": "ABR",
+  "tracked": true
  },
  "R9T6QHxeYMPQAqeHLuSnqT6DijiAfofsm7CByPppump": {
   "created_at": 1793842295.0,
@@ -33845,6 +34366,21 @@
   "symbol": "AOP",
   "tracked": true
  },
+ "dWHGVrdRWFQ7SgXEoxfTF8vnhpBYdSX5wzmbAospump": {
+  "created_at": 1795893308.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 400112.0203,
+  "pool": "59PYM91MuPcjrA2SwF7wzPRUnvDmToS1sMuy5P4AKgWR",
+  "rug": {
+   "danger_risks": [],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 0.05062466438392317,
+   "top10_holder_pct": 0.5062466438392317
+  },
+  "symbol": "SPCX7F",
+  "tracked": true
+ },
  "dWVDBLcCxjRHPiazo1RX4wYwrV1AbMVB1XgZHUFpump": {
   "created_at": 1791916179.0,
   "first_seen": 1791919335.5763674,
@@ -34207,6 +34743,21 @@
    "top10_holder_pct": 8.008536474283881
   },
   "symbol": "WRHND",
+  "tracked": true
+ },
+ "hGenTvzmwK6VxwCsNXabhmrdiByCpENiyyxFyNYpump": {
+  "created_at": 1795973641.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 4253019.102,
+  "pool": "8KeaNYCscKbsFssaydZeM3TNZQNuTpZJErQi1s4q88Qu",
+  "rug": {
+   "danger_risks": [],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 0.04996991802239138,
+   "top10_holder_pct": 0.4996991802239138
+  },
+  "symbol": "ABR",
   "tracked": true
  },
  "hKyXZVKmrBDPhKKhdSaaGf1qrFwUkwjqrdzRc63farm": {
@@ -35888,6 +36439,23 @@
    "top10_holder_pct": 20.724387186023918
   },
   "symbol": "SIDOOR",
+  "tracked": false
+ },
+ "zej1JSGaZ3DizkjaCTTxGXZdT1U8yNuwLZyetSApump": {
+  "created_at": 1796016793.0,
+  "first_seen": 1796028180.8732483,
+  "liquidity_usd": 63780.5641,
+  "pool": "frYr9eiZQZWvSGXMzmi2AicPrbemKzPkpHFMjKBChVs",
+  "rug": {
+   "danger_risks": [
+    "Low Liquidity"
+   ],
+   "lp_lock_days": Infinity,
+   "lp_locked_pct": 100.0,
+   "max_holder_pct": 0.05176000870170176,
+   "top10_holder_pct": 0.08660903335754527
+  },
+  "symbol": "SDROP2",
   "tracked": false
  },
  "zotpfy6hFMdkWvgoqMfzcxAAUGXa9aY8wZi2FTspump": {
