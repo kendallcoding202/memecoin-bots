@@ -2,12 +2,12 @@
 
 Fake $1,000. Buys tokens up 5–60% in the last hour with $20,000+ volume, 10% of equity per trade, at most 5 open. Exits at a 40% stop or a 150% target.
 
-Started Oct 10 14:42 UTC, 79.5 days ago. Updated Dec 29 03:03 UTC. Tracking 1163 tokens that passed the rug filter, out of 3155 seen.
+Started Oct 10 14:42 UTC, 79.9 days ago. Updated Dec 29 12:48 UTC. Tracking 1167 tokens that passed the rug filter, out of 3166 seen.
 
 |                | Bot One | Random entries, same tokens and rules |
 | -------------- | ------- | ------------------------------------- |
-| Return         | **-6.6%** | median -22.6% (range -49.2% to +3.2%) |
-| Closed trades  | 14 | median 11 |
+| Return         | **-6.6%** | median -22.8% (range -49.2% to +3.2%) |
+| Closed trades  | 14 | median 10.5 |
 | Win rate       | 21% | |
 | Stops hit      | 11 | |
 | Max drawdown   | 28.2% | |
